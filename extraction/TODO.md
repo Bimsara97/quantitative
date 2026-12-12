@@ -1,0 +1,3 @@
+- Q001: add remark possible duplicate household with Q003
+- Q006: add remark possible duplicate household with Q007
+- Q006: add Member1 '(නම සඳහන් කර නැත)' 2/2; Q007: Member1 '(නම සඳහන් කර නැත)' 1/2

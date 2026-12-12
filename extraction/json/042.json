@@ -1,0 +1,13 @@
+{"Q_No":"042","Q1_1_Name":"S. මරි අම්මා [?]","Q1_1_Age":85,"Q1_2":"වේලුපිල්ල [?] වත්ත, [?]","Q1_3":"Maligakanda","Q1_4":"කොළඹ","Q1_7":3,"Q1_7_1_Year":2017,"Q1_8":2,"Q1_8_1":2,"Q1_11_1":3,
+"q1112":[4,4,4,4,4,4,4,4,4,4],"Q1_11_3":1,"Q1_11_4":1,"Q1_11_5":2,
+"q21":[4,4,4,4,5,5,5,4],
+"q22":{"HomeIncome":[2,2],"Community":[1,2],"Member1":["(නම සඳහන් කර නැත) – මඩකලපුවේ [?]",1,2],"Guests":[1,1],"ElderMobility":[2,1]},
+"Q2_3":3,"Q2_4":"[?] ගැටලු නැත","Q3_1_1":2,"Q3_1_2":2,
+"q313":{"InterestLoan":[0,0],"BankLoan":[0,0],"CreditCard":[0,0],"Maintenance":[0,5000],"Utility":[1000,4500],"Transport":[1500,3000],"EduExp":[0,null],"OtherExp1":["වයිෆයි ගාස්තු",650,4300]},
+"Q3_1_4":2,"Q3_1_5":4,"Q3_1_5_Reason":"වයස් ගත වෙලා නිසා රැකියාවක් කර ගැනීමට නොහැකි වී ඇත","Q3_1_6_Time":1,"Q3_1_6_Cost":4,"Q3_1_7":2,"Q3_1_8":1,"Q3_2_1":2,
+"Q3_3_1":2,"Q3_3_2":1,"Q3_3_2_Spec":"[?] සමඟ පොදු කතාබහ","Q3_3_3":2,"Q3_3_4":3,"Q3_3_5":2,"Q3_3_6":1,
+"q337":[1,2,3,7],"Q3_3_8":1,"Q3_3_8_Resolved":1,"Q3_3_9":3,
+"q341":[4,4,4,4,4,4,4,4,4],"Q3_4_3":"ඉඩකඩ සීමා වී. පවුල් 3ක් එක නිවසක ඉන්නේ.","Q3_4_4":2,"Q3_4_6":4,"Q3_4_7":2,
+"Remarks":"No questionnaire number and no date. Respondent's name partly illegible ('S. මරි අම්මා', 85 yrs), recorded as HH. Q1.2 contains a place name (probably previous residence). Q1.7 '9ක් වසර', year 2017. Tamil Hindu; marital status column written 'නැත' for both (99); education 'පාසල් ගොස් නැත' (1). Q1.10: 'රැකියාවක් නොකරයි'; note at foot of p.1: 'අස්වැසුම – 5000/-', 'වැඩිහිටි දීමනාව මාසිකව ලබයි – 5000/-'; total not stated. Q2.1 first four scores overwritten 8→4. Q2.2 community & memberships 'Yes – මඩකලපුවේ [?]' / 'No'; guests Yes/Yes; elder mobility 'No – [?]' / 'Yes'. Q3.1.3 loans struck through (0); utility before 'No WB / 1000 EB', after '2500 WB / 2000 EB' (4500); extra row 'වයිෆයි ගාස්තු' 650 → 4300. Q3.4.1 all ticked at 4. Q3.4.2, Q3.4.5, Q4.1 blank.",
+"members":[[1,"S. මරි අම්මා [?] (HH)",1,85,2,2,2,null,2,null,1],[2,"(දුව)",3,58,2,2,2,null,2,null,1]],
+"income":[[null,"(නම සඳහන් කර නැත)",11,"අස්වැසුම",5000],[null,"(නම සඳහන් කර නැත)",11,"වැඩිහිටි දීමනාව",5000]]}

@@ -1,0 +1,13 @@
+{"Q_No":"016","Int_Date":null,"Q1_1_Name":"K M කල්හා [?]","Q1_1_Age":22,"Q1_3":"හේනමුල්ල",
+"Q1_7":1,"Q1_7_1_Year":2026,"Q1_8":4,"Q1_8_1":3,"Q1_10_Total_Stated":75000,"Q1_11_1":3,
+"q1112":[4,4,4,4,4,4,4,4,4,3],"Q1_11_3":2,"Q1_11_4":1,
+"q21":[7,7,5,5,7,5,3,5],
+"Q2_3":2,"Q2_4":"නැත","Q3_1_1":2,"Q3_1_2":2,
+"q313":{"InterestLoan":[null,0],"BankLoan":[null,0],"CreditCard":[null,0],"Maintenance":[0,null],"MgmtFee":[0,0],"Utility":[1800,3200],"Transport":[8000,5000],"EduExp":[0,0],"OtherExp1":["මාසික වියදම් (brace)",null,70000]},
+"Q3_1_4":1,"Q3_1_5":1,"Q3_1_6_Time":2,"Q3_1_7":3,"Q3_1_8":1,"Q3_2_1":2,
+"Q3_3_1":2,"Q3_3_2":1,"Q3_3_2_Spec":"සාමාන්‍ය කතා බහ","Q3_3_3":2,"Q3_3_4":2,"Q3_3_5":2,"Q3_3_6":1,
+"q337":[1,2,3],"Q3_3_8":1,"Q3_3_8_Resolved":1,"Q3_3_9":3,
+"q341":[5,5,5,5,5,5,5,5,5],"Q3_4_5":"CCTV සවිකිරීම","Q3_4_6":3,"Q3_4_7":2,
+"Remarks":"Questionnaire number box blank (sheet numbered 16); interview date, address, district, DS and GN not written. Respondent surname partly illegible. Q1.7.1 year written 2026 (consistent with Q1.7 = under 1 year). Son's age written '1/2' (entered 0). Q1.10 earner not named ('—'); job 'කාර්මිකයා' [?], 75,000 – nature not stated. Q1.11.5 not answered. Q2.2 '—' in home-income row, rest of table struck through (all 99). Q3.1.3 utility before 'WB 800, EB 1000', after 'WB 2000, EB 1200'; transport figures overwritten (read 8000 before, 5000 after – verify); maintenance after-column scribbled. Q3.4.4 not answered; 3.4.2, 3.4.3, 4.1 blank. Q3.4.7 ticked No, struck through. Q3.1.6 cost not ticked.",
+"members":[[1,"K M කල්හා",1,22,1,1,2,2,null,null,5],[2,"Samantha",2,25,1,1,1,2,null,null,5],[3,"Son",3,0,1,1,1,1,2,null,1]],
+"income":[[null,"(නම සඳහන් කර නැත)",null,"කාර්මිකයා [?]",75000]]}

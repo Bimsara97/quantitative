@@ -1,0 +1,13 @@
+{"Q_No":"070","Q1_1_Name":"Amalka Perera","Q1_1_Age":20,"Q1_2":"1C/F14 [?]/04","Q1_3":"Seewalipura","Q1_7":3,"Q1_7_1_Year":2019,"Q1_8":2,"Q1_8_1":2,"Q1_10_Total_Stated":90000,"Q1_11_1":2,
+"q1112":[4,4,4,4,4,4,4,4,4,4],"Q1_11_3":2,"Q1_11_4":1,"Q1_11_5":1,
+"q21":[5,5,5,5,5,4,5,4],
+"q22":{"HomeIncome":[2,2],"Community":[2,2],"Guests":[1,1]},
+"Q2_3":1,"Q3_1_1":2,"Q3_1_2":2,
+"q313":{"InterestLoan":[0,150000],"Maintenance":[0,100],"MgmtFee":[0,null],"Utility":[1500,3900],"EduExp":[2000,5000],"Saving1":["ඉතුරුම් නැත",0,0],"OtherExp1":["මාසික වියදම් (brace)",null,100000]},
+"Q3_1_4":1,"Q3_1_5":2,"Q3_1_5_Reason":"[partly illegible] වෙනස් වෙලා [?]","Q3_1_6_Cost":4,"Q3_1_7":2,"Q3_1_8":3,"Q3_2_1":2,
+"Q3_3_1":2,"Q3_3_2":1,"Q3_3_3":2,"Q3_3_4":1,"Q3_3_5":5,"Q3_3_6":4,
+"q337":[1,9],"Q3_3_7_Other_Spec":"UDA","Q3_3_8":1,"Q3_3_8_Resolved":2,"Q3_3_9":1,
+"q341":[4,5,5,5,5,5,6,6,4],"Q3_4_2":"නිවසක් ලැබීම","Q3_4_3":"Drugs වැඩියි [?], ඉඩ මදි වීම","Q3_4_4":1,"Q3_4_5":"ඉඩ ටිකක් වැඩි කරන්න (තව කාමරයක්)","Q3_4_6":1,
+"Remarks":"No questionnaire number and no interview date written (same English-hand enumerator as Q062-069). Q1.1 'Amalka Perera (20 years)'; Q1.2 floor overwritten [?]; Q1.4-Q1.6 blank. Members (Sinhala, Buddhist): මව 48 (F, married, O/L); පියා 52 (M, married, O/L); නංගි 17 (F, O/L); respondent row 'ප්‍රතිචාර දක්වන්නා' 20 (sex written 'M', A/L); marital blank for the two youngest. Q1.10: Temporary, Unskilled, 50,000 (earner not named; 'own income' column 50,000 struck); 'ඇඳුම් මැසීම' Temporary, Unskilled '(කම්හලක [?])' 40,000; total 90,000. Q2.1 security '4' written over another digit [?]. Q2.2 all rows ✗ except guests ✓/✓. Q3.1.3 maintenance 'Rs.100 per month'; management fee '—'; utility before WB 500 + EB 1000, after WB 2000 + EB 1900; savings '—'; brace total 100,000. Q3.1.5 ticks at (1) (scribbled) and (2) – coded 2. Q3.1.7 tick at (2), small mark at (3). Q3.4.3 first line erased/illegible. Q3.4.4 reason blank (arrow only). Q3.4.7 crossed out; Q4.1 blank.",
+"members":[[1,"Amalka Perera",1,20,1,1,1,null,2,null,6],[2,"(මව)",6,48,1,1,2,2,2,null,5],[3,"(පියා)",6,52,1,1,1,2,2,null,5],[4,"(නංගි)",7,17,1,1,2,null,2,null,5]],
+"income":[[null,"(නම සඳහන් කර නැත)",5,"Unskilled (Temporary)",50000],[null,"(නම සඳහන් කර නැත)",5,"ඇඳුම් මැසීම – Unskilled (Temporary)",40000]]}

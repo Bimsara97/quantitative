@@ -1,0 +1,13 @@
+{"Q_No":"037","Q1_1_Name":"ඩෙන්සිල් රොෂාන්","Q1_1_Age":41,"Q1_3":"Torrington වත්ත","Q1_7":3,"Q1_8":2,"Q1_8_1":2,"Q1_10_Total_Stated":40000,"Q1_11_1":3,
+"q1112":[4,4,4,4,4,3,3,4,3,1],"Q1_11_3":2,"Q1_11_4":2,"Q1_11_5":2,
+"q21":[3,3,3,3,3,3,3,3],
+"q22":{"HomeIncome":[2,2],"Community":[2,2],"Guests":[2,2],"ElderMobility":[2,2]},
+"Q2_3":3,"Q3_1_1":2,"Q3_1_2":2,
+"q313":{"InterestLoan":[0,50000],"BankLoan":[0,0],"Maintenance":[0,0],"Utility":[1000,3500],"Transport":[2000,3000],"EduExp":[0,0],"OtherExp1":["වයිෆයි ගාස්තු",0,2500],"Saving1":["ඉතුරුම් නැත",null,0]},
+"Q3_1_4":2,"Q3_1_6_Time":3,"Q3_1_6_Cost":6,"Q3_1_7":2,"Q3_1_8":4,"Q3_2_1":2,
+"Q3_3_1":4,"Q3_3_2":2,"Q3_3_3":2,"Q3_3_4":3,"Q3_3_5":2,"Q3_3_6":2,
+"q337":[9],"Q3_3_7_Other_Spec":"UDA","Q3_3_8":1,"Q3_3_8_Resolved":3,"Q3_3_9":3,
+"q341":[2,2,2,2,2,2,2,2,2],"Q3_4_3":"ඉඩ [?] නැති වීම","Q3_4_4":2,"Q3_4_6":4,"Q3_4_7":2,
+"Remarks":"No questionnaire number and no date. Q1.2, Q1.4–Q1.6 blank. Q1.7 '7ක්' (years). Elder son (19) 'undergraduate' – coded A/L (6). Q1.10 earner not named: '3 wheel රියදුරු' 40,000, nature '–'. Q2.2 all rows 'නැත' / 'No'. Q3.1.3 interest loan after 50,000 with note 'ණය [?]'; management fee after has a struck-out entry; utility before 'No WB / EB 1000', after 'WB 2000 / EB 1500' (3500); extra row with unclear label 0 → 2500; savings 'නැත'. Q3.1.5 not answered. Q3.3.7 box 9 ticked 'UDA'. Q3.4.1 all ticked at 2. Q3.4.2, Q3.4.5 and Q4.1 blank.",
+"members":[[1,"ඩෙන්සිල් රොෂාන්",1,41,1,1,1,2,2,null,6],[2,"Priyanji (Wife)",2,39,1,1,2,2,2,null,5],[3,"(පුතා)",3,19,1,1,1,1,2,null,6],[4,"(පුතා)",3,16,1,1,1,1,2,null,5],[5,"(දුව)",3,12,1,1,2,1,2,null,4]],
+"income":[[null,"(නම සඳහන් කර නැත)",null,"3 wheel රියදුරු",40000]]}

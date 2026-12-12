@@ -1,0 +1,13 @@
+{"Q_No":"067","Q1_1_Name":"Radush Wanakumara","Q1_1_Age":25,"Q1_2":"1C/F5/U2","Q1_3":"Priyadarshana Mw. / Sangaraja Mw.","Q1_7":3,"Q1_7_1_Year":2018,"Q1_8":2,"Q1_8_1":2,"Q1_10_Total_Stated":95000,"Q1_11_1":3,
+"q1112":[4,4,3,4,2,2,3,4,4,1],"Q1_11_3":2,"Q1_11_4":2,"Q1_11_5":2,
+"q21":[5,5,5,5,5,5,2,1],
+"q22":{"HomeIncome":[2,2],"Community":[1,2],"Sport1":["Rugger",1,2],"Guests":[1,1]},
+"Q2_3":2,"Q3_1_1":2,"Q3_1_2":2,
+"q313":{"InterestLoan":[0,150000],"OtherDebt1":["(නම සඳහන් කර නැත)",0,0],"Maintenance":[0,1000],"MgmtFee":[0,0],"Utility":[1800,5800],"Transport":[3000,10000],"EduExp":[2000,4000],"Saving1":["ඉතුරුම් නැත",0,0],"OtherExp1":["මාසික වියදම් (brace)",null,88000]},
+"Q3_1_4":1,"Q3_1_5":1,"Q3_1_6_Time":1,"Q3_1_6_Cost":4,"Q3_1_8":3,"Q3_2_1":2,
+"Q3_3_1":4,"Q3_3_2":2,"Q3_3_3":4,"Q3_3_4":2,"Q3_3_5":5,"Q3_3_6":4,
+"q337":[1],"Q3_3_8":2,"Q3_3_8_Resolved":4,"Q3_3_9":2,
+"q341":[1,5,5,3,4,3,2,3,1],"Q3_4_4":1,"Q3_4_6":2,
+"Remarks":"No questionnaire number and no interview date written (same English-hand enumerator as Q062-066). Q1.5/Q1.6 blank. Members (Sinhala, Buddhist): මව 54 (F, widow, O/L); මල්ලි 18 (M, unmarried, A/L); අයියා 28 (M, unmarried, O/L); respondent row marked 'ප්‍රතිචාර' 25 (M, unmarried, O/L). Q1.10: අයියා – Temporary, Cashier, 45,000; respondent – Casual, Labour, 50,000. Q2.2 memberships ✗/✗ (not entered); guests Yes/Yes; elder mobility 'Same' (99). Q3.1.3 other debts struck (0); maintenance after 'Rs.1000/-'; utility before WB (overwritten, read 800 [?]) + EB 1000, after WB 3000 + EB 2800; savings '—'; brace total 88,000. Q3.1.6 ticks at (1) and (4). Q3.1.7 scribbled over (2)/(3) – left 99. Q3.4.2, Q3.4.3, Q3.4.5 struck through (no answer); Q3.4.4 'ඔව්' without reason; Q3.4.7 crossed out; Q4.1 blank.",
+"members":[[1,"Radush Wanakumara",1,25,1,1,1,1,2,null,5],[2,"(මව)",6,54,1,1,2,3,2,null,5],[3,"(මල්ලි)",7,18,1,1,1,1,2,null,6],[4,"(අයියා)",7,28,1,1,1,1,2,null,5]],
+"income":[[4,"අයියා",5,"Cashier (Temporary)",45000],[1,"Radush Wanakumara",5,"Labour (Casual)",50000]]}

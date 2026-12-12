@@ -1,0 +1,13 @@
+{"Q_No":"072","Q1_1_Name":"Akila Dhananjana","Q1_1_Age":35,"Q1_2":"1C/F10/U8","Q1_3":"Sangaraja Mw.","Q1_7":3,"Q1_7_1_Year":2018,"Q1_8":1,"Q1_8_1":2,"Q1_10_Total_Stated":60000,"Q1_11_1":4,
+"q1112":[4,4,3,3,3,3,4,3,4,1],"Q1_11_3":3,"Q1_11_4":2,"Q1_11_5":2,
+"q21":[4,4,4,4,2,2,1,1],
+"q22":{"HomeIncome":[2,2],"Community":[1,2],"Sport1":["Cricket",1,2],"Member1":["(නම සඳහන් කර නැත)",2,1],"Guests":[1,2]},
+"Q2_3":3,"Q3_1_1":2,"Q3_1_2":2,
+"q313":{"OtherExp1":["මාසික වියදම් (brace)",null,60000]},
+"Q3_1_4":2,"Q3_1_5":1,"Q3_1_6_Time":1,"Q3_1_6_Cost":4,"Q3_1_7":3,"Q3_1_8":3,"Q3_2_1":2,
+"Q3_3_1":4,"Q3_3_2":1,"Q3_3_3":4,"Q3_3_4":2,"Q3_3_5":4,"Q3_3_6":3,
+"q337":[1,9],"Q3_3_7_Other_Spec":"UDA","Q3_3_8":1,"Q3_3_8_Resolved":3,"Q3_3_9":3,
+"q341":[4,4,4,4,4,4,4,3,2],"Q3_4_3":"රෙදි වේළීමට තැනක් නැත; Play Ground එකක් නැ","Q3_4_4":2,"Q3_4_5":"Car Parking; Play ground","Q3_4_6":3,
+"Remarks":"No questionnaire number and no interview date written (same English-hand enumerator as Q062-071). Q1.1 age written '(35 years)' [?]; Q1.4-Q1.6 blank; Q1.7.1 written '298' – read 2018 [?]. Members (Sinhala, Buddhist): Wife 30 (F, married, O/L); Son 10 (M, G-5); respondent row 'ප්‍රතිචාර දක්වන්නා' 35 (M, married, A/L). Q1.10 Permanent, 'ලිපිකරු [?]', 60,000 (nature 99 – only 'permanent'). Q2.2 Cricket ✓/✗; memberships ✗/✓ (unnamed); guests Yes/No; elder mobility 'Same' (99). Q3.1.3 no amounts – upward arrows in the 'after' column for management fee, utility, transport and education (increased); brace total 60,000. Q3.1.6 ticks at (1) and (4). Q3.4.2 blank; Q3.4.7 crossed out; Q4.1 blank.",
+"members":[[1,"Akila Dhananjana",1,35,1,1,1,2,2,null,6],[2,"(Wife)",2,30,1,1,2,2,2,null,5],[3,"(Son)",3,10,1,1,1,null,2,null,3]],
+"income":[[null,"(නම සඳහන් කර නැත)",null,"ලිපිකරු [?] (Permanent)",60000]]}

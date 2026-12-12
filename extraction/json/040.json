@@ -1,0 +1,13 @@
+{"Q_No":"040","Q1_1_Name":"M. ගනේෂ්වර","Q1_1_Age":38,"Q1_3":"වේලුපිල්ල [?] වත්ත, [?]","Q1_7":3,"Q1_8":2,"Q1_8_1":2,"Q1_10_Total_Stated":80000,"Q1_11_1":2,
+"q1112":[4,4,4,4,4,4,4,4,3,1],"Q1_11_3":2,"Q1_11_4":2,"Q1_11_5":2,
+"q21":[4,4,4,4,4,4,4,4],
+"q22":{"HomeIncome":[2,2],"Community":[2,2],"Guests":[1,1],"ElderMobility":[99,99]},
+"Q2_3":3,"Q2_4":"පඩිපෙළ, පොදු ස්ථාන, පෞද්ගලිකත්වය","Q3_1_1":2,"Q3_1_2":2,
+"q313":{"InterestLoan":[0,60000],"BankLoan":[0,0],"Maintenance":[2500,null],"Utility":[1500,3500],"Transport":[3000,7500],"EduExp":[0,null],"Saving1":["ඉතුරුම් නැත",0,null]},
+"Q3_1_4":2,"Q3_1_5":1,"Q3_1_6_Time":1,"Q3_1_6_Cost":4,"Q3_1_7":2,"Q3_1_8":4,"Q3_2_1":2,
+"Q3_3_1":4,"Q3_3_2":2,"Q3_3_3":3,"Q3_3_4":2,"Q3_3_5":2,"Q3_3_6":4,
+"Q3_3_8":1,"Q3_3_8_Resolved":4,"Q3_3_9":3,
+"q341":[4,4,4,4,4,4,4,4,4],"Q3_4_2":"විශේෂයක් නොමැත","Q3_4_3":"විශේෂයක් නොමැත","Q3_4_4_Spec":"විශේෂයක් නොමැත","Q3_4_6":3,"Q3_4_7_Spec":"වෙනසක් නොමැත",
+"Remarks":"No questionnaire number and no date. Q1.2, Q1.4–Q1.6 blank. Q1.3 partly illegible. Single-member household (HH, Tamil Hindu). Q1.10 job '[?] ලිපිකරු' [?] 80,000, nature '–'. Q2.2 guests 'Yes' / 'සාමාන්‍ය පරිදි – Yes'; elder mobility 'Same / වෙනසක් නැත' (99). Q3.1.3 maintenance before 2,500 (as written); after-column bracket with a smudged note; utility before 'WB No / 1500 EB', after 'WB 2000 / EB 1500' (3500); transport after read as 7,500. Q3.3.7 no box ticked (stray mark) – left blank/99. Q3.4.4 and Q3.4.7 not ticked; comments written. Q3.4.1 all ticked at 4. Q3.4.5 and Q4.1 blank.",
+"members":[[1,"M. ගනේෂ්වර",1,38,2,2,1,2,2,null,6]],
+"income":[[1,"M. ගනේෂ්වර",null,"[?] ලිපිකරු",80000]]}

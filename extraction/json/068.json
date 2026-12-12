@@ -1,0 +1,13 @@
+{"Q_No":"068","Q1_1_Name":"Rajeshwaran","Q1_1_Age":38,"Q1_2":"1C/F13/U2","Q1_3":"Torrington Watta","Q1_7":3,"Q1_7_1_Year":2018,"Q1_8":1,"Q1_8_1":2,"Q1_10_Total_Stated":110000,"Q1_11_1":3,
+"q1112":[4,4,3,3,3,3,4,4,4,1],"Q1_11_3":2,"Q1_11_4":1,"Q1_11_5":2,
+"q21":[5,5,5,5,5,2,2,2],
+"q22":{"HomeIncome":[2,2],"Community":[1,2],"Sport1":["Volleyball",1,2],"Guests":[1,1]},
+"Q2_3":2,"Q3_1_1":2,
+"q313":{"InterestLoan":[0,150000],"Maintenance":[0,100],"MgmtFee":[0,null],"Utility":[null,2250],"OtherExp1":["බෙහෙත්",2000,5000],"Saving1":["ඉතුරුම් නැත",0,0],"OtherExp2":["මාසික වියදම් (brace)",null,100000]},
+"Q3_1_4":2,"Q3_1_5":2,"Q3_1_5_Reason":"අපි [?] 2 දෙනා [?] [partly illegible] රැකියාවක් [?] [partly illegible]","Q3_1_6_Time":1,"Q3_1_6_Cost":4,"Q3_1_7":3,"Q3_1_8":3,"Q3_2_1":2,
+"Q3_3_1":4,"Q3_3_2":2,"Q3_3_3":3,"Q3_3_4":3,"Q3_3_5":4,"Q3_3_6":3,
+"q337":[1,9],"Q3_3_7_Other_Spec":"UDA","Q3_3_8":1,"Q3_3_8_Resolved":3,"Q3_3_9":3,
+"q341":[5,5,5,5,5,5,5,5,5],"Q3_4_2":"නිවසක් ලැබීම","Q3_4_3":"ආරක්ෂාව මදි [?]","Q3_4_4":1,"Q3_4_6":2,
+"Remarks":"No questionnaire number and no interview date written (same English-hand enumerator as Q062-067). Q1.1 'Rajeshwaran 38 Year'; Q1.4-Q1.6 blank. Members (Tamil, Hindu): ආච්චි 90 (F, widow, disability 'ඇවිදීමට අපහසුයි' [?], education 'පාසල් ගොස් නැත' [?] – coded grandmother/other relative); අම්මා 64 (F, widow, G-5); බිරිඳ 35 (F, married, G-8); පුතා 18 (M, unmarried, O/L); දුව 14 (F, marital struck, G-9); respondent row 'ප්‍රතිචාර දක්වන්නා' 38 (M, married, O/L). Q1.10 two rows bracketed with earner note 'අපි 2 දෙනා [?]' – Temporary, Unskilled Labour, 60,000 and 50,000; stated total read 110,000 [?]. Q2.2 memberships ✗/✗ (not entered); elder mobility '—'. Q3.1.2 tick on the border of (1)/(2) – left 99. Q3.1.3 maintenance after 100; management fee before '—'; utility after WB 250 + EB 2000 (before blank); transport/education blank; extra row 'බෙහෙත්' 2000 / 5000; savings '—'; brace 'Rs. 100,000/-'. Q3.1.6 ticks at (1) and (4). Q3.4.1 hope row circle between 5 and 6 (read 5) [?]. Q3.4.5 blank; Q3.4.7 crossed out; Q4.1 blank.",
+"members":[[1,"Rajeshwaran",1,38,2,2,1,2,2,null,5],[2,"(ආච්චි)",8,90,2,2,2,3,1,"ඇවිදීමට අපහසුයි [?]",1],[3,"(අම්මා)",6,64,2,2,2,3,2,null,3],[4,"(බිරිඳ)",2,35,2,2,2,2,2,null,4],[5,"(පුතා)",3,18,2,2,1,1,2,null,5],[6,"(දුව)",3,14,2,2,2,null,2,null,4]],
+"income":[[null,"අපි 2 දෙනා [?]",5,"Unskilled Labour (Temporary)",60000],[null,"අපි 2 දෙනා [?]",5,"Unskilled Labour (Temporary)",50000]]}
